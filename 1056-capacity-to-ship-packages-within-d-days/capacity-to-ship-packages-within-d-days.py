@@ -10,7 +10,6 @@ class Solution:
                 curr_wt += weights[i]
                 if curr_wt > mid :
                     days_count += 1
-                    curr_wt -= weights[i]
                     curr_wt = weights[i]
             if days_count <= days :
                 right = mid 
