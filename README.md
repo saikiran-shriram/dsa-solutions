@@ -30,7 +30,7 @@ Daily LeetCode practice — Data Structures & Algorithms
 - Practice: Daily LeetCode problem-solving
 
 ## Contest Participation
-- LeetCode Contests Participated: 3
+- LeetCode Contests Participated: 4
 
 ## Connect
 - LinkedIn: [linkedin.com/in/saikiran-shriram](https://linkedin.com/in/saikiran-shriram)
