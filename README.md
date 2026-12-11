@@ -25,7 +25,7 @@ Daily LeetCode practice — Data Structures & Algorithms
 - Design Data Structures
 
 ## Progress
-- Total Solved: 180+
+- Total Solved: 190+
 - Difficulty: Easy, Medium & Hard
 - Practice: Daily LeetCode problem-solving
 
