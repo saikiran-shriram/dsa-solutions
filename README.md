@@ -25,12 +25,12 @@ Daily LeetCode practice — Data Structures & Algorithms
 - Design Data Structures
 
 ## Progress
-- Total Solved: 200+
+- Total Solved: 220+
 - Difficulty: Easy, Medium & Hard
 - Practice: Daily LeetCode problem-solving
 
 ## Contest Participation
-- LeetCode Contests Participated: 4
+- LeetCode Contests Participated: 6
 
 ## Connect
 - LinkedIn: [linkedin.com/in/saikiran-shriram](https://linkedin.com/in/saikiran-shriram)
